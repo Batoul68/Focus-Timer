@@ -5,8 +5,15 @@ const resetButton = document.querySelector("#resetButton");
 
 const timerDisplay = document.querySelector("#timer");
 
+const frameElement = document.getElementById("frameImg");
+const frames = [
+  "assets/new_frame1.png",
+  "assets/new_frame2.png"
+];
+
 let timeRemaining = 25 * 60;
 let timerInterval = null;
+let currentFrameIndex = 0;
 
 // Update the timer on the screen
 function updateTimerDisplay() {
@@ -16,6 +23,18 @@ function updateTimerDisplay() {
   timerDisplay.textContent =
     `${minutes}:${seconds.toString().padStart(2, "0")}`;
 }
+
+function changeFrame() {
+  currentFrameIndex++;
+
+  if(currentFrameIndex >= frames.length) {
+    currentFrameIndex = 0;
+  }
+  frameElement.src = frames[currentFrameIndex];
+}
+
+// Change frame every 2 seconds
+setInterval(changeFrame, 2000);
 
 // Add event listeners for the buttons
 // when they are clicked, run the anonymous function

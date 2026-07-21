@@ -41,7 +41,6 @@ body {
   display: block;
   width: 100%;
   height: auto;
-  top:-20px;
 }
 
 #timer {
@@ -50,6 +49,8 @@ body {
   left: 50%;
   font-family: monospace, Courier New;
   transform: translate(-50%, -50%);
+  color: white;
+  
 
   margin: 0;
   font-size: 100px;
