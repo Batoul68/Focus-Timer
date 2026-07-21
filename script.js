@@ -46,7 +46,7 @@ startButton.addEventListener("click", function() {
   timerInterval = setInterval(function () {
     if (timeRemaining > 0) {
       timeRemaining--;
-      document.getElementById("frameImg").src = "assets/character_frame_awake.png";
+      document.getElementById("cat").src = "assets/character_awake.png";
       updateTimerDisplay();
     }
     else {
@@ -59,7 +59,7 @@ startButton.addEventListener("click", function() {
 pauseButton.addEventListener("click", function() {
   clearInterval(timerInterval);
   timerInterval = null;
-  document.getElementById("frameImg").src = "assets/character_frame_asleep.png";
+  document.getElementById("cat").src = "assets/character_asleep.png";
 });
 
 resetButton.addEventListener("click", function () {
@@ -67,7 +67,7 @@ resetButton.addEventListener("click", function () {
   timerInterval = null;
 
   timeRemaining = 25 * 60;
-  document.getElementById("frameImg").src = "assets/character_frame_asleep.png";
+  document.getElementById("cat").src = "assets/character_asleep.png";
   updateTimerDisplay();
 });
 
